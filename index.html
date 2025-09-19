@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cafe Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+<body>
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal" style="display:flex;">
+    <div class="modal-content">
+      <h2 id="modalTitle">Login</h2>
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <button id="submitLogin">Login</button>
+      <p id="toggleForm">Don't have an account? <a href="#">Register</a></p>
+    </div>
+  </div>
+
+  <!-- Home Page -->
+  <div id="homePage" style="display:none;">
+    <header class="navbar">
+      <div class="logo">☕ Cafe Finder</div>
+      <nav>
+        <button id="logoutBtn">🚪 Logout</button>
+      </nav>
+    </header>
+
+    <main class="home-content">
+      <h1>Welcome to Cafe Finder</h1>
+      <p>Find the best cafes in your favorite city!</p>
+      <input type="text" id="cityInput" placeholder="Enter city (e.g. Delhi)">
+      <button id="goSearchBtn">🔍 Search Cafes</button>
+    </main>
+  </div>
+
+  <!-- Search Page -->
+  <div id="searchPage" style="display:none;">
+    <header class="navbar">
+      <div class="logo">☕ Cafe Finder</div>
+      <nav>
+        <button id="backHomeBtn">🏠 Home</button>
+        <button id="logoutBtn2">🚪 Logout</button>
+        <!-- Floating Sidebar Toggle Button -->
+        <button id="sidebarToggle">📑</button>
+
+      </nav>
+    </header>
+
+    <div id="map"></div>
+    <div id="sidebar"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
